@@ -11,6 +11,7 @@ dependencies = [
     "fastparquet>=2026.9.0",
     "nhl-api-py>=3.3.0",
     "pandas>=3.0.6",
+    "polars>=2.1.0",
     "pyarrow>=26.0.0",
     "scikit-learn>=1.9.1",
     "tqdm>=4.70.1",

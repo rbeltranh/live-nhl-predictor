@@ -79,7 +79,7 @@ def save_seasons_data(v:bool = DEFAULT_VERBOSE):
     games_df.to_parquet(DEFAULT_GAMES_FILE_PATH, index=False)
     
     
-def save_json_from_game(game_id, v: bool = DEFAULT_VERBOSE):
+def save_json_from_game(game_id, v: bool = DEFAULT_VERBOSE) -> dict:
     file_path = Path(f"{DEFAULT_PLAY_BY_PLAY_PATH}{game_id}.json")
     if file_path.exists():
         if v:
